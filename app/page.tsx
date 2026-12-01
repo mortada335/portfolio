@@ -4,6 +4,7 @@ import About from "@/components/about"
 import Skills from "@/components/skills"
 import Projects from "@/components/projects"
 import Experience from "@/components/experience"
+import Certificates from "@/components/certificates"
 import Contact from "@/components/contact"
 import Footer from "@/components/Footer"
 import ThemeToggle from "@/components/theme-toggle"
@@ -24,6 +25,7 @@ export default function Home() {
       <Skills />
       <Projects />
       <Experience />
+      <Certificates />
       <Contact />
       <Footer />
     </main>

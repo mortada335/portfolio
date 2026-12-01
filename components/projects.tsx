@@ -40,7 +40,7 @@ export default function Projects() {
             "Configured Firebase Authentication and Firestore security rules to enforce strict tenant data isolation."
           ],
           html_url: "https://github.com/Mortada335/school-management-saas",
-          homepage: "",
+          homepage: "https://school-management-system-cebfd.web.app/dashboard",
           topics: ["react", "typescript", "tailwind", "firebase", "saas", "multi-tenant"],
           language: "React 19",
         },
@@ -53,7 +53,7 @@ export default function Projects() {
             "Constructed a multi-branch backend to oversee car inventories."
           ],
           html_url: "https://github.com/Mortada335/car-gallery",
-          homepage: "",
+          homepage: "https://car-gallery-git-development-mortadas-projects-7df6b9fb.vercel.app/",
           topics: ["vue", "nodejs", "postgresql", "tailwind", "full-stack"],
           language: "Vue",
         },
@@ -97,7 +97,7 @@ export default function Projects() {
             "Developed reusable, responsive UI components with modern design patterns and animations."
           ],
           html_url: "https://github.com/Mortada335/devconnect",
-          homepage: "",
+          homepage: "https://find-developer.mortadaahmad56.workers.dev/",
           topics: ["react", "context-api", "state-management", "tailwind"],
           language: "React",
         },
@@ -145,6 +145,34 @@ export default function Projects() {
           homepage: "",
           topics: ["react", "shadcn", "form-logic", "aswar-group"],
           language: "React",
+        },
+        {
+          id: 8,
+          name: "Lume — Minimalist E-Commerce Platform",
+          description: "A modern minimalist e-commerce storefront with product browsing, advanced filtering, cart management, and simulated checkout.",
+          bullets: [
+            "Built a modern e-commerce storefront with product browsing, advanced filtering, product details, cart management, and simulated checkout.",
+            "Designed a reusable feature-based architecture with centralized data models, lazy-loaded routes, and reusable UI components.",
+            "Improved maintainability and performance through code cleanup and a fully self-contained offline image system."
+          ],
+          html_url: "https://github.com/Mortada335/lume-ecommerce",
+          homepage: "https://lume-ecommerce.mortadaahmad56.workers.dev/",
+          topics: ["react", "vite", "tailwind", "zustand", "react-router"],
+          language: "React",
+        },
+        {
+          id: 9,
+          name: "RippleIQ",
+          description: "Executive-level decision support platform for universities that analyzes proposed operational shifts, simulates alternative scenarios, and compiles explainable, audit-ready Markdown reports.",
+          bullets: [
+            "Analyzes proposed operational shifts (e.g., 5-day to 4-day on-campus schedules) to surface second- and third-order consequences across students, faculty, labs, housing, and transit.",
+            "Identifies affected stakeholder groups, simulates alternative scenarios, surfaces critical risks and hidden assumptions, and calculates confidence levels.",
+            "Compiles explainable, audit-ready Markdown reports while keeping final authority with human decision-makers (human_review_required: true)."
+          ],
+          html_url: "https://github.com/Mortada335/ripple-iq",
+          homepage: "https://ripple-iq.vercel.app/",
+          topics: ["react", "typescript", "tailwind", "decision-support", "simulation"],
+          language: "TypeScript",
         },
       ])
       setLoading(false)
@@ -339,6 +367,38 @@ export function useCheckoutForm() {
     resolver: zodResolver(checkoutSchema),
     defaultValues: { customerName: '', email: '', totalAmount: 0, paymentMethod: 'Cash' }
   })
+}`,
+    "Lume — Minimalist E-Commerce Platform": `// Zustand cart store with persistent state & item quantity management
+import { create } from 'zustand'
+
+export const useCartStore = create((set) => ({
+  items: [],
+  addItem: (product) =>
+    set((state) => {
+      const existing = state.items.find((i) => i.id === product.id)
+      if (existing) {
+        return {
+          items: state.items.map((i) =>
+            i.id === product.id ? { ...i, quantity: i.quantity + 1 } : i
+          ),
+        }
+      }
+      return { items: [...state.items, { ...product, quantity: 1 }] }
+    }),
+  clearCart: () => set({ items: [] }),
+}))`,
+    "RippleIQ": `// Decision support output contract enforcing human-in-the-loop review
+export interface RippleAnalysisReport {
+  decisionTitle: string
+  stakeholders: string[]
+  scenarios: Array<{
+    name: string
+    confidence: number
+    risks: string[]
+    assumptions: string[]
+  }>
+  human_review_required: true
+  markdownReport: string
 }`,
   }
 
