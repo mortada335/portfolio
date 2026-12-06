@@ -1,6 +1,6 @@
 # Mortada Ahmed — Front-End Developer (React & Vue)
 
-> Front-end Developer with 3 years of professional experience specializing in **Vue.js** and **React**. I engineer high-performance digital products designed for scalability, market success, and pristine UX. My approach combines clean-code paradigms with a founder's mindset—focusing on user-centric solutions that drive business value.
+> Front-end Developer with 2+ years of professional experience specializing in **Vue.js** and **React**. I engineer high-performance digital products designed for scalability, market success, and pristine UX. My approach combines clean-code paradigms with a founder's mindset—focusing on user-centric solutions that drive business value.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-violet?style=for-the-badge&logo=next.js)](https://github.com/Mortada335)
 [![GitHub](https://img.shields.io/badge/GitHub-Mortada335-181717?style=for-the-badge&logo=github)](https://github.com/Mortada335)

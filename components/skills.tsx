@@ -22,7 +22,7 @@ export default function Skills() {
       name: "Languages & Frameworks",
       icon: <Globe className="h-5 w-5" />,
       skills: [
-        { name: "JavaScript", detail: "Built 10+ production SPAs with ES6+ features" },
+        { name: "JavaScript", detail: "Built 3 production SPAs with ES6+ features" },
         { name: "TypeScript", detail: "Enforced type safety across large-scale codebases" },
         { name: "Vue.js", detail: "Primary framework — delivered 5 enterprise dashboards" },
         { name: "React", detail: "Built modern UIs with hooks, context, and server components" },

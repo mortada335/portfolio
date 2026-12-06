@@ -62,7 +62,7 @@ const Footer = () => {
                 <Github className="h-4 w-4" />
               </a>
               <a
-                href="https://linkedin.com/in/mortada-ahmed"
+                href="https://linkedin.com/in/mortada-ahmad"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2.5 rounded-full border border-border/50 bg-muted/30 text-muted-foreground hover:text-primary hover:border-primary/40 hover:bg-primary/10 hover:shadow-[0_0_12px_rgba(139,92,246,0.2)] transition-all duration-300"

@@ -89,7 +89,7 @@ export default function About() {
                   <p className="text-base text-muted-foreground mb-4 leading-relaxed">
                     I am a software developer with a strong foundation in computer science and clean code engineering. Currently pursuing my 
                     <span className="text-foreground font-semibold"> Bachelor of Science in Computer Science</span> at the prestigious 
-                    <span className="text-foreground font-semibold"> University of Technology, Baghdad</span> (03/2025 – Present).
+                    <span className="text-foreground font-semibold"> University of Technology, Baghdad</span> (11/2021 – 06/2025).
                   </p>
                   <p className="text-base text-muted-foreground leading-relaxed">
                     My design approach focuses on crafting interactive and responsive front-end applications utilizing Vue.js, React, and Next.js, backed by structured APIs and relational databases. Having collaborated on key enterprise systems, I emphasize robust logic, clean abstractions, and pixel-perfect responsiveness.

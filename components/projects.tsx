@@ -39,7 +39,7 @@ export default function Projects() {
             "Designed a responsive, accessible UI with Tailwind CSS v4 and shadcn/ui primitives.",
             "Configured Firebase Authentication and Firestore security rules to enforce strict tenant data isolation."
           ],
-          html_url: "https://github.com/Mortada335/school-management-saas",
+          html_url: "https://github.com/mortada335/school-management-system",
           homepage: "https://school-management-system-cebfd.web.app/dashboard",
           topics: ["react", "typescript", "tailwind", "firebase", "saas", "multi-tenant"],
           language: "React 19",
@@ -52,7 +52,7 @@ export default function Projects() {
             "Developed an advanced front-end featuring search filters and car comparison functionality.",
             "Constructed a multi-branch backend to oversee car inventories."
           ],
-          html_url: "https://github.com/Mortada335/car-gallery",
+          html_url: "https://github.com/Mortada335/carGallery",
           homepage: "https://car-gallery-git-development-mortadas-projects-7df6b9fb.vercel.app/",
           topics: ["vue", "nodejs", "postgresql", "tailwind", "full-stack"],
           language: "Vue",
@@ -65,7 +65,7 @@ export default function Projects() {
             "Engineered a feature-rich dashboard with analytics and dynamic data visualization capabilities.",
             "Integrated charts, tables, and authentication."
           ],
-          html_url: "https://github.com/Mortada335/vue-admin-dashboard",
+          html_url: "https://github.com/mortada335/shadcn-vue-admin-dashboard",
           homepage: "",
           topics: ["vue", "tailwind", "rest-api", "analytics"],
           language: "Vue",
@@ -80,7 +80,7 @@ export default function Projects() {
             "Performed UI/UX testing to improve layout flow and reduce user friction across the platform.",
             "Contributed to design system consistency by building reusable components and shared utilities."
           ],
-          html_url: "https://github.com/Mortada335/ecommerce-admin",
+          html_url: "",
           homepage: "",
           topics: ["react", "shadcn", "typescript", "tailwind", "aswar-group"],
           language: "TypeScript",
@@ -96,7 +96,7 @@ export default function Projects() {
             "Created interactive dashboards to visualize developer data and salary insights.",
             "Developed reusable, responsive UI components with modern design patterns and animations."
           ],
-          html_url: "https://github.com/Mortada335/devconnect",
+          html_url: "https://github.com/Mortada335/find-developer",
           homepage: "https://find-developer.mortadaahmad56.workers.dev/",
           topics: ["react", "context-api", "state-management", "tailwind"],
           language: "React",
@@ -111,7 +111,7 @@ export default function Projects() {
             "Collaborated closely with backend teams to integrate complex REST API logic.",
             "Refined page layouts and interaction patterns."
           ],
-          html_url: "https://github.com/Mortada335/jawahir-management",
+          html_url: "",
           homepage: "",
           topics: ["vue", "tailwind", "rest-api", "aswar-group"],
           language: "Vue",
@@ -126,7 +126,7 @@ export default function Projects() {
             "Enhanced performance through UI restructuring.",
             "Strengthened the frontend architecture."
           ],
-          html_url: "https://github.com/Mortada335/video-analytics",
+          html_url: "",
           homepage: "",
           topics: ["vue", "video-api", "tailwind", "aswar-group"],
           language: "Vue",
@@ -141,7 +141,7 @@ export default function Projects() {
             "Performed UI/UX testing to improve layout flow.",
             "Contributed to design system consistency."
           ],
-          html_url: "https://github.com/Mortada335/altaawon-dashboard",
+          html_url: "",
           homepage: "",
           topics: ["react", "shadcn", "form-logic", "aswar-group"],
           language: "React",
@@ -501,14 +501,16 @@ export interface RippleAnalysisReport {
                         </Button>
                       </div>
                     </CardContent>
-                    <CardFooter className="pt-2 border-t border-border/20 flex justify-center w-full">
-                      <Button variant="ghost" size="sm" asChild className="w-full hover:text-primary hover:bg-primary/15 transition-all duration-200">
-                        <a href={repo.html_url} target="_blank" rel="noopener noreferrer" className="text-xs font-bold flex justify-center items-center w-full">
-                          <Github className="mr-1.5 h-3.5 w-3.5" />
-                          View Source Code
-                        </a>
-                      </Button>
-                    </CardFooter>
+                    {repo.html_url && (
+                      <CardFooter className="pt-2 border-t border-border/20 flex justify-center w-full">
+                        <Button variant="ghost" size="sm" asChild className="w-full hover:text-primary hover:bg-primary/15 transition-all duration-200">
+                          <a href={repo.html_url} target="_blank" rel="noopener noreferrer" className="text-xs font-bold flex justify-center items-center w-full">
+                            <Github className="mr-1.5 h-3.5 w-3.5" />
+                            View Source Code
+                          </a>
+                        </Button>
+                      </CardFooter>
+                    )}
                   </Card>
                 </motion.div>
               ))}

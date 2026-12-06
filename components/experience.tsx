@@ -20,7 +20,7 @@ export default function Experience() {
     {
       company: "Aswar Group",
       position: "Front-End Developer",
-      period: "03/2025 - Present",
+      period: "03/2025 - 08/2026",
       location: "Baghdad, Iraq (Hybrid)",
       description: "Spearhead front-end architecture, API integrations, and layout optimizations for high-traffic compound management software, video analytics panels, and comprehensive ERP portals.",
       technologies: ["Vue.js", "React", "Next.js", "NuxtJS", "Tailwind CSS", "shadcn/ui", "REST APIs", "TypeScript"],
