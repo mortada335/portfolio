@@ -87,8 +87,8 @@ export default function About() {
                     <GraduationCap className="h-5 w-5" /> Education & Bio
                   </h3>
                   <p className="text-base text-muted-foreground mb-4 leading-relaxed">
-                    I am a software developer with a strong foundation in computer science and clean code engineering. Currently pursuing my 
-                    <span className="text-foreground font-semibold"> Bachelor of Science in Computer Science</span> at the prestigious 
+                    I am a software developer with a strong foundation in computer science and clean code engineering. I hold a 
+                    <span className="text-foreground font-semibold"> Bachelor of Science in Computer Science</span> from the prestigious 
                     <span className="text-foreground font-semibold"> University of Technology, Baghdad</span> (11/2021 – 06/2025).
                   </p>
                   <p className="text-base text-muted-foreground leading-relaxed">
